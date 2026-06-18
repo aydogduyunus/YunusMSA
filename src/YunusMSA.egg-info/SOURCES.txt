@@ -1,0 +1,10 @@
+README.md
+setup.py
+src/YunusMSA/__init__.py
+src/YunusMSA/aligner.py
+src/YunusMSA.egg-info/PKG-INFO
+src/YunusMSA.egg-info/SOURCES.txt
+src/YunusMSA.egg-info/dependency_links.txt
+src/YunusMSA.egg-info/requires.txt
+src/YunusMSA.egg-info/top_level.txt
+tests/test_aligner.py

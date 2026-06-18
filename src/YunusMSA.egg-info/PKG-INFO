@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: YunusMSA
+Version: 0.1.0
+Summary: Çoklu Dizi Hizalaması (MSA) aracı
+Author: Yunus Aydoğdu
+Requires-Dist: numpy
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary
